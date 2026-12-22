@@ -1,7 +1,0 @@
-Problem 1: College Student Registration System Beginner String cleaning Story: A college is developing an online student registration portal. 
-During registration, students enter their names manually. Some students enter their names with unnecessary spaces,
-while others use inconsistent capitalization. For example: " rahul kumar " "ANANYA RAO" " sai krishna " The college wants to maintain properly formatted student names 
-in its database. Your task: Write a Python program that: Accepts the student's full name. Removes unnecessary spaces from the beginning and end. Converts the name i
-nto title case. Displays the original name and cleaned name. Displays the total number of characters in the cleaned name.
-Expected output: Enter student name: rahul kumar
-Original Name: rahul kumar Cleaned Name: Rahul Kumar Total Characters: 11 Hint: strip(), title(), len()
